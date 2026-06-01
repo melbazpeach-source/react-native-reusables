@@ -15,7 +15,7 @@
     ]
   },
   "dependencies": {
-    "@clerk/clerk-expo": "^2.16.1",
+    "@clerk/clerk-expo": "^2.19.31",
     "@rn-primitives/accordion": "~1.2.0",
     "@rn-primitives/alert-dialog": "~1.2.0",
     "@rn-primitives/aspect-ratio": "~1.2.0",
